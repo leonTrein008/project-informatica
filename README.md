@@ -460,4 +460,19 @@ dat er een footer en 2 heads zijn - testen en fixen
 dat alles werkt en ik deze weektaak kan inleveren
 
 </details>
+
+<details>
+<summary>27-12-2026 16:14:50 (UTC+01:00) | Opslaan | leonTrein008 | 2 gewijzigde bestanden (+0/−5)</summary>
+
+- **Uitgevoerd door:** leonTrein008
+- **Branch:** main
+- **Websitebestanden na deze actie:** 1
+- **Vorige opgeslagen versie:** [acd5c5d177af392335dc8d9579f4d2784cb35a55](https://github.com/leonTrein008/project-informatica/commit/acd5c5d177af392335dc8d9579f4d2784cb35a55)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| script.js | Verwijderd | 0 | 1 |
+| style.css | Verwijderd | 0 | 4 |
+
+</details>
 <!-- arhc-weblab:log:end -->
