@@ -442,4 +442,22 @@ dat er een footer en 2 heads zijn - testen en fixen
 dat er een footer en 2 heads zijn - testen en fixen
 
 </details>
+
+<details>
+<summary>27-12-2026 15:49:13 (UTC+01:00) | Run | leonTrein008 | 1 gewijzigde bestanden (+21/−13)</summary>
+
+- **Uitgevoerd door:** leonTrein008
+- **Branch:** main
+- **Websitebestanden na deze actie:** 3
+- **Vorige opgeslagen versie:** [6d61bcb5b3072bf91bd69cdfeac11c6313b0fffa](https://github.com/leonTrein008/project-informatica/commit/6d61bcb5b3072bf91bd69cdfeac11c6313b0fffa)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 21 | 13 |
+
+**Verwachting voor Run**
+
+dat alles werkt en ik deze weektaak kan inleveren
+
+</details>
 <!-- arhc-weblab:log:end -->
