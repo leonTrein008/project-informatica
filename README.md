@@ -1096,4 +1096,18 @@ dat deze test het resultaat geeft wat ik verwacht en niet het resultaat va - tes
 dat deze test het resultaat geeft wat ik verwacht en niet het resultaat va - testen en fixen
 
 </details>
+
+<details>
+<summary>30-12-2026 14:36:18 (UTC+01:00) | Opslaan | leonTrein008 | 1 gewijzigde bestanden (+0/−3)</summary>
+
+- **Uitgevoerd door:** leonTrein008
+- **Branch:** main
+- **Websitebestanden na deze actie:** 2
+- **Vorige opgeslagen versie:** [c37017f49eb027d1af67af9d726830a4611881a4](https://github.com/leonTrein008/project-informatica/commit/c37017f49eb027d1af67af9d726830a4611881a4)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 0 | 3 |
+
+</details>
 <!-- arhc-weblab:log:end -->
