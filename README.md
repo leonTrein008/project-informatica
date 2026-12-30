@@ -890,4 +890,18 @@ Geen websitebestanden gewijzigd.
 dat alles werkt en ik deze weektaak kan inleveren - testen en fixen
 
 </details>
+
+<details>
+<summary>30-12-2026 12:37:53 (UTC+01:00) | Opslaan | leonTrein008 | 1 gewijzigde bestanden (+3/−1)</summary>
+
+- **Uitgevoerd door:** leonTrein008
+- **Branch:** main
+- **Websitebestanden na deze actie:** 2
+- **Vorige opgeslagen versie:** [f752996df7d1e67b99a54cc934fc7a625bff0862](https://github.com/leonTrein008/project-informatica/commit/f752996df7d1e67b99a54cc934fc7a625bff0862)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 3 | 1 |
+
+</details>
 <!-- arhc-weblab:log:end -->
